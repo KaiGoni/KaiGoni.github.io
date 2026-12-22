@@ -1,0 +1,14 @@
+:root {
+    /*  Colors  */
+        /*  Main  */
+        --color-background: aliceblue;
+        --color-acent: #ddeeff;
+        --color-dark: #202040;
+        --color-nav: white;
+
+        /*  About  */
+        --color-timeline: gold;
+        --color-education-title: #bbffcc;
+        --color-education-content: #eeffdd;
+        --color-education-footer: #aaddcc;
+}

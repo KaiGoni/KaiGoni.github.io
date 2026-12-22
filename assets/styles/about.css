@@ -31,51 +31,89 @@ body {
   text-align: center;
 }
 
-@media screen and (min-width: 900px) {
-  .content {
-    flex-direction: row;
-  }
-}
-
-@media screen and (max-width: 900px) {
-  .content {
-    flex-direction: column;
-  }
-
-  .bio {
-    text-align: center;
-  }
-}
-
-@media screen and (max-width: 500px) {
-  .profile-pic {
-    width: 90%;
-    height: auto;
-  }
-
-  .header {
-    font-size: 36px;
-  }
-
-  .bio {
-    font-size: 18px;
-  }
-}
-
 .bio {
   display: flex;
-  align-items: center;
-  width: 95%;
-  margin-bottom: 4px;
+  align-items: stretch;
   position: relative;
+  flex-direction: row;
+}
+
+.about-links {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  position: relative;
+  min-width: 0;
+}
+
+.about-spacer {
+  flex: 1;
+  min-height: 0;
 }
 
 .about {
-  margin: 20px 20px;
+  margin: 0 20px;
   font-size: 24px;
   padding: 20px;
   background-color: #ddeeff;
   border-radius: 20px;
+}
+
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 24px;
+  padding: 20px;
+  margin-right: 50px;
+  position: relative;
+}
+
+.links a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #888;
+  transition: color 0.2s ease;
+}
+
+.links a:hover {
+  color: black;
+}
+
+.links svg {
+  width: 36px;
+  height: 36px;
+  display: block;
+  stroke-width: 1.8;
+}
+
+.links::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  width: 10px;
+  background-color: gold;
+}
+
+.link-button {
+  padding: 8px;
+  background-color: white;
+  border-radius: 10px;
+}
+
+.link-button:hover {
+  background-color: #ddeeff;
+}
+
+.link-button img {
+  display: block;
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
 }
 
 /*Timeline*/
@@ -91,11 +129,16 @@ main {
   height: 70px;
 }
 
-.transition-leftBar, .transition-rightBar {
+.transition-leftBar, .transition-rightBar, .transition-topBar {
   position: absolute;
   width: 10px;
   height: 30px;
   background-color: gold;
+}
+
+.transition-topBar {
+  right: 50px;
+  top: 0;
 }
 
 .transition-leftBar {
@@ -114,7 +157,7 @@ main {
   top: 40px;
 }
 
-.transition-centerBar {
+.transition-centerBar, .transition-centerTopBar {
   position: absolute;
   width: calc(100% - 40px);
   height: 10px;
@@ -123,7 +166,11 @@ main {
   left: 20px;
 }
 
-.transition-left .transition-centerBar {
+.transition-centerTopBar {
+  width: calc(100% - 70px);
+}
+
+.transition-left .transition-centerBar, .transition-centerTopBar {
   border-top-left-radius: 10px;
   border-bottom-right-radius: 10px;
 }
@@ -201,8 +248,8 @@ main {
 .content-bottomright {
   border-bottom-left-radius: 8px;
   border-bottom: 2px solid black;
-  padding-bottom: 0px;
-  padding-top: 0px;
+  padding-bottom: 0;
+  padding-top: 0;
 }
 
 .content-topleft {
@@ -220,7 +267,7 @@ main {
   position: absolute;
   width: 12px;
   height: 100%;
-  top: 0px;
+  top: 0;
 }
 
 .content-text {
@@ -255,4 +302,52 @@ main {
 .bayside-high-school::before {
   background-color: darkblue;
   left: 90px;
+}
+
+@media screen and (min-width: 900px) {
+  .content {
+    flex-direction: row;
+  }
+}
+
+@media screen and (max-width: 900px) {
+  .bio {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .profile-pic {
+    width: min(400px, 90%);
+    height: auto;
+    margin: 0 auto 20px;
+  }
+
+  .about-links {
+    width: 100%;
+    flex: none;
+    min-width: 0;
+  }
+
+  .about {
+    margin: 0 20px;
+  }
+
+  .links {
+    margin-right: 50px;
+  }
+}
+
+@media screen and (max-width: 500px) {
+  .profile-pic {
+    width: 90%;
+    height: auto;
+  }
+
+  .header {
+    font-size: 36px;
+  }
+
+  .bio {
+    font-size: 18px;
+  }
 }
