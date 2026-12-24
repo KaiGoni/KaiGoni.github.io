@@ -55,7 +55,7 @@ body {
   margin: 0 20px;
   font-size: 24px;
   padding: 20px;
-  background-color: #ddeeff;
+  background-color: var(--color-acent);
   border-radius: 20px;
 }
 
@@ -96,24 +96,7 @@ body {
   top: 0;
   bottom: 0;
   width: 10px;
-  background-color: gold;
-}
-
-.link-button {
-  padding: 8px;
-  background-color: white;
-  border-radius: 10px;
-}
-
-.link-button:hover {
-  background-color: #ddeeff;
-}
-
-.link-button img {
-  display: block;
-  width: 40px;
-  height: 40px;
-  object-fit: contain;
+  background-color: var(--color-timeline);
 }
 
 /*Timeline*/
@@ -133,7 +116,7 @@ main {
   position: absolute;
   width: 10px;
   height: 30px;
-  background-color: gold;
+  background-color: var(--color-timeline);
 }
 
 .transition-topBar {
@@ -161,7 +144,7 @@ main {
   position: absolute;
   width: calc(100% - 40px);
   height: 10px;
-  background-color: gold;
+  background-color: var(--color-timeline);
   top: 30px;
   left: 20px;
 }
@@ -194,8 +177,7 @@ main {
 }
 
 .content {
-  background-color: #eeffdd;
-  /*background-color: #fff9f0;*/
+  background-color: var(--color-education-content);
   border-block-color: black;
   padding-top: 10px;
   padding-bottom: 20px;
@@ -205,9 +187,7 @@ main {
   padding: 10px;
   font-size: 36px;
   text-align: center;
-  /*background-color: orange;*/
-  background-color: #bbffcc;
-  /*background-color: #eeffdd;*/
+  background-color: var(--color-education-title);
   border-bottom: 1px solid black;
 }
 
@@ -219,6 +199,11 @@ main {
 .left .content {
   margin-right: 30px;
   padding-right: 50px;
+  padding-left: 80px;
+}
+
+.left::before {
+  right: 40px;
 }
 
 .right::before, .left::before {
@@ -227,7 +212,7 @@ main {
   top: 0;
   width: 10px;
   height: 100%;
-  background-color: gold;
+  background-color: var(--color-timeline);
 }
 
 .content-right {
@@ -260,6 +245,8 @@ main {
 .content-bottomleft {
   border-bottom-right-radius: 8px;
   border-bottom: 2px solid black;
+  padding-bottom: 0;
+  padding-top: 0;
 }
 
 .content::before {
@@ -283,8 +270,7 @@ main {
   justify-content: center;
   font-weight: bold;
   font-size: 16px;
-  /*background-color: white;*/
-  background-color: #aaddcc;
+  background-color: var(--color-education-footer);
   border-top: 1px solid black;
 }
 
@@ -295,12 +281,12 @@ main {
 
 .cooper-union::before {
   /*background-color: goldenrod;*/
-  background-color: black;
+  background-color: var(--color-education-cooper);
   left: 90px;
 }
 
 .bayside-high-school::before {
-  background-color: darkblue;
+  background-color: var(--color-education-bayside);
   left: 90px;
 }
 
