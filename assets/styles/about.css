@@ -261,6 +261,29 @@ main {
   display: block;
 }
 
+.certification-content {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.certification-entry {
+  width: 300px;
+  height: 300px;
+  text-align: center;
+  align-content: center;
+  margin: 10px;
+  background-color: var(--color-certification-background);
+  border-radius: 20px;
+  padding: 15px;
+  border: 2px solid var(--color-certification-title);
+}
+
+.certification-entry img {
+  width: 160px;
+  height: 160px;
+}
+
 .position {
   font-weight: bold;
 }
@@ -288,6 +311,43 @@ main {
 .bayside-high-school::before {
   background-color: var(--color-education-bayside);
   left: 90px;
+}
+
+.title-education {
+  background-color: var(--color-education-title);
+}
+.title-certifications {
+  background-color: var(--color-certification-title);
+}
+.title-experience {
+  background-color: var(--color-experience-title);
+}
+.title-teaching {
+  background-color: var(--color-teaching-title);
+}
+.content-education {
+  background-color: var(--color-education-content);
+}
+.content-certifications {
+  background-color: var(--color-certification-content);
+}
+.content-experience {
+  background-color: var(--color-experience-content);
+}
+.content-teaching {
+  background-color: var(--color-teaching-content);
+}
+.footer-education {
+  background-color: var(--color-education-footer);
+}
+.footer-certifications {
+  background-color: var(--color-certification-footer);
+}
+.footer-experience {
+  background-color: var(--color-experience-footer);
+}
+.footer-teaching {
+  background-color: var(--color-teaching-footer);
 }
 
 @media screen and (min-width: 900px) {

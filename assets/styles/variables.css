@@ -13,4 +13,14 @@
         --color-education-footer: #aaddcc;
         --color-education-bayside: darkblue;
         --color-education-cooper: black;
+        --color-certification-title: #f6aa6f;
+        --color-certification-content: #fad4b7;
+        --color-certification-background: #fce3cf;
+        --color-certification-footer: #f4944b;
+        --color-experience-title: #98e9f5;
+        --color-experience-content: #ccf4fa;
+        --color-experience-footer: #31d3ec;
+        --color-teaching-title: #c4b5c3;
+        --color-teaching-content: #e1dae1;
+        --color-teaching-footer: #b5a3b4;
 }
